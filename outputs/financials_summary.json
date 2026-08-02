@@ -1,0 +1,32 @@
+{
+  "bear": {
+    "total_invested_cny": 130000.0,
+    "y5_extractable_cash_cny": 0.0,
+    "net_profit_cny": -130000.0,
+    "realized_roi_5y": -1.0,
+    "realized_cagr_5y": -1.0,
+    "y5_revenue_cny": 265740.0,
+    "y5_ebitda_cny": 37484.3,
+    "y5_paying": 240
+  },
+  "base": {
+    "total_invested_cny": 145000.0,
+    "y5_extractable_cash_cny": 623195.6,
+    "net_profit_cny": 478195.6,
+    "realized_roi_5y": 3.297901,
+    "realized_cagr_5y": 0.338601,
+    "y5_revenue_cny": 1019700.0,
+    "y5_ebitda_cny": 386416.5,
+    "y5_paying": 1000
+  },
+  "bull": {
+    "total_invested_cny": 155000.0,
+    "y5_extractable_cash_cny": 1300381.2,
+    "net_profit_cny": 1145381.2,
+    "realized_roi_5y": 7.389556,
+    "realized_cagr_5y": 0.530199,
+    "y5_revenue_cny": 1792200.0,
+    "y5_ebitda_cny": 756429.0,
+    "y5_paying": 1800
+  }
+}

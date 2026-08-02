@@ -1,0 +1,113 @@
+{
+  "bear": [
+    {
+      "year": 1,
+      "cum_roi": -1.0,
+      "annualized": -1.0,
+      "extractable_cny": 0.0,
+      "invested_cny": 85000.0
+    },
+    {
+      "year": 2,
+      "cum_roi": -1.0,
+      "annualized": -1.0,
+      "extractable_cny": 0.0,
+      "invested_cny": 115000.0
+    },
+    {
+      "year": 3,
+      "cum_roi": -1.0,
+      "annualized": -1.0,
+      "extractable_cny": 0.0,
+      "invested_cny": 130000.0
+    },
+    {
+      "year": 4,
+      "cum_roi": -1.0,
+      "annualized": -1.0,
+      "extractable_cny": 0.0,
+      "invested_cny": 130000.0
+    },
+    {
+      "year": 5,
+      "cum_roi": -1.0,
+      "annualized": -1.0,
+      "extractable_cny": 0.0,
+      "invested_cny": 130000.0
+    }
+  ],
+  "base": [
+    {
+      "year": 1,
+      "cum_roi": -0.887992,
+      "annualized": -0.887992,
+      "extractable_cny": 9520.7,
+      "invested_cny": 85000.0
+    },
+    {
+      "year": 2,
+      "cum_roi": -0.915814,
+      "annualized": -0.709852,
+      "extractable_cny": 10523.2,
+      "invested_cny": 125000.0
+    },
+    {
+      "year": 3,
+      "cum_roi": -0.567663,
+      "annualized": -0.243851,
+      "extractable_cny": 62688.8,
+      "invested_cny": 145000.0
+    },
+    {
+      "year": 4,
+      "cum_roi": 0.632959,
+      "annualized": 0.13043,
+      "extractable_cny": 236779.1,
+      "invested_cny": 145000.0
+    },
+    {
+      "year": 5,
+      "cum_roi": 3.297901,
+      "annualized": 0.338601,
+      "extractable_cny": 623195.6,
+      "invested_cny": 145000.0
+    }
+  ],
+  "bull": [
+    {
+      "year": 1,
+      "cum_roi": -0.753399,
+      "annualized": -0.753399,
+      "extractable_cny": 20961.1,
+      "invested_cny": 85000.0
+    },
+    {
+      "year": 2,
+      "cum_roi": -0.632883,
+      "annualized": -0.394098,
+      "extractable_cny": 47725.2,
+      "invested_cny": 130000.0
+    },
+    {
+      "year": 3,
+      "cum_roi": 0.186675,
+      "annualized": 0.058711,
+      "extractable_cny": 183934.7,
+      "invested_cny": 155000.0
+    },
+    {
+      "year": 4,
+      "cum_roi": 2.509369,
+      "annualized": 0.368697,
+      "extractable_cny": 543952.2,
+      "invested_cny": 155000.0
+    },
+    {
+      "year": 5,
+      "cum_roi": 7.389556,
+      "annualized": 0.530199,
+      "extractable_cny": 1300381.2,
+      "invested_cny": 155000.0
+    }
+  ]
+}

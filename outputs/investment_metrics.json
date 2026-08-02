@@ -1,0 +1,73 @@
+{
+  "seed": 20260802,
+  "n_sims": 20000,
+  "invested_cny_reference": 145000.0,
+  "base_path_extractable_cny": 623195.6,
+  "win_rate": 0.3843,
+  "avg_gain_cny": 195872.35,
+  "avg_loss_cny": 105680.16,
+  "payoff_ratio_b": 1.8534,
+  "expected_moic": 1.070389,
+  "expected_roi_5y": 0.070389,
+  "expected_ann_return_path_mean": -0.123167,
+  "expected_ann_return": 0.013697,
+  "downside_deviation_ann": 0.202657,
+  "risk_adjusted_ann_return": -0.138295,
+  "kelly": {
+    "f_star": 0.052108,
+    "f_half": 0.026054,
+    "total_capital_cny": 1000000.0,
+    "optimal_stake_cny": 52107.77,
+    "half_kelly_stake_cny": 26053.89,
+    "formula": "f* = p - (1-p)/b",
+    "recommendation": "采用半 Kelly 作为自有资金投入上限（更稳健）；且不超过精益计划累计注资需求"
+  },
+  "outcome_mix": {
+    "hard_fail": 0.29485,
+    "zombie": 0.32085,
+    "modest_success": 0.2662,
+    "strong_success": 0.1181
+  },
+  "percentiles_moic": {
+    "p10": 0.034,
+    "p50": 0.5795,
+    "p90": 2.7901
+  },
+  "scenarios_deterministic": {
+    "bear": {
+      "realized_roi_5y": -1.0,
+      "realized_cagr_5y": -1.0,
+      "total_invested_cny": 130000.0,
+      "y5_extractable_cash_cny": 0.0,
+      "y5_paying": 240,
+      "y5_revenue_cny": 265740.0,
+      "y5_ebitda_cny": 37484.3
+    },
+    "base": {
+      "realized_roi_5y": 3.297901,
+      "realized_cagr_5y": 0.338601,
+      "total_invested_cny": 145000.0,
+      "y5_extractable_cash_cny": 623195.6,
+      "y5_paying": 1000,
+      "y5_revenue_cny": 1019700.0,
+      "y5_ebitda_cny": 386416.5
+    },
+    "bull": {
+      "realized_roi_5y": 7.389556,
+      "realized_cagr_5y": 0.530199,
+      "total_invested_cny": 155000.0,
+      "y5_extractable_cash_cny": 1300381.2,
+      "y5_paying": 1800,
+      "y5_revenue_cny": 1792200.0,
+      "y5_ebitda_cny": 756429.0
+    }
+  },
+  "definitions": {
+    "win": "MOIC >= 1 (recovered_cash >= invested within 5y)",
+    "payoff_ratio": "E[net|win] / E[-net|lose]",
+    "expected_ann_return": "(E[MOIC])^(1/5) - 1  （期望MOIC隐含年化，主披露）",
+    "expected_ann_return_path_mean": "E[MOIC_i^(1/5)-1]（路径年化均值，右偏下更低）",
+    "risk_adjusted_ann": "(E[MOIC])^(1/5)-1 - λ * downside_dev(ann_i)",
+    "moic_basis": "recovered = uniform(band) × invested (outcome tree)"
+  }
+}

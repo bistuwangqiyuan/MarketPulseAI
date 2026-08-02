@@ -1,0 +1,248 @@
+# MarketPulse AI — 可审计假设单一来源
+# 货币：CNY（主）。USD 仅作对照。
+meta:
+  report_date: "2026-08-02"
+  keyword: "stock markets"
+  keyword_snapshot_date: "2026-07-18"
+  currency: CNY
+  total_risk_capital_cny: 1000000
+  usd_cny: 6.771  # YCharts 2026-07-28
+  random_seed: 20260802
+  founder_hours_per_week: 20
+  funding_mode: bootstrapped_self_funded
+
+keyword_snapshot:
+  query: stock markets
+  search_volume: 20000
+  growth_pct: 400
+  region: US
+  intent: informational
+  intent_score: 7
+  category: Business and Finance
+  source: need.txt trending_now snapshot
+  note: 搜索量为采集快照，不可用公开 Trends 精确复原；不作为财务硬输入
+
+market:
+  us_fund_investors: 125000000  # ICI 2025 Fact Book: more than 125 million
+  us_fund_households: 74000000
+  fund_household_share: 0.56
+  # TAM: 美国个人投资者「付费金融信息/教育/工具」可寻址收入（模型推算）
+  # 假设：1.25亿人中约 8% 有付费信息/工具意愿 × 年 ARPU ¥480 ≈ TAM
+  tam_willingness_rate: 0.08
+  tam_arpu_cny_year: 480
+  # SAM: 英语、以素养+客观仪表盘为主、避开投顾的细分
+  sam_share_of_tam: 0.12
+  # SOM: 5 年内可获 SAM 的份额（精益、SEO 驱动）
+  som_share_of_sam_y5: 0.004
+
+fx:
+  usd_cny: 6.771
+  as_of: "2026-07-28"
+  source: YCharts USD/CNY
+
+scoring_weights:
+  roi_executability: 0.18
+  compliance: 0.20
+  automation: 0.15
+  gtm_software: 0.12
+  unit_econ: 0.15
+  moat: 0.10
+  hours_fit: 0.10
+
+# 分数 0-10；compliance < 6 强制淘汰
+candidates:
+  - id: atlas_literacy_dashboard
+    name: MarketPulse Atlas
+    one_liner: 零人工股市素养微课 + 客观市场仪表盘（无荐股、无买卖信号）
+    scores:
+      roi_executability: 8.2
+      compliance: 9.0
+      automation: 8.5
+      gtm_software: 8.0
+      unit_econ: 7.5
+      moat: 6.5
+      hours_fit: 8.0
+    rejected: false
+  - id: news_digest_facts
+    name: 结构化财经新闻/披露摘要
+    one_liner: 定时抓取公开新闻与 SEC 披露，生成带出处的事实摘要
+    scores:
+      roi_executability: 7.5
+      compliance: 8.5
+      automation: 9.0
+      gtm_software: 7.0
+      unit_econ: 6.5
+      moat: 5.5
+      hours_fit: 7.5
+    rejected: false
+  - id: portfolio_ledger_backtest
+    name: 自助组合记账与回测沙盒
+    one_liner: 用户自有持仓记账 + 历史回测，不做推荐
+    scores:
+      roi_executability: 7.0
+      compliance: 8.8
+      automation: 7.0
+      gtm_software: 6.5
+      unit_econ: 7.0
+      moat: 7.0
+      hours_fit: 6.5
+    rejected: false
+  - id: earnings_explainer
+    name: 财报日历 + 通俗解读
+    one_liner: 财报日程与文件要点的非建议式解释
+    scores:
+      roi_executability: 7.2
+      compliance: 8.0
+      automation: 8.0
+      gtm_software: 7.2
+      unit_econ: 6.8
+      moat: 6.0
+      hours_fit: 7.0
+    rejected: false
+  - id: breadth_radar
+    name: 市场广度/波动客观雷达
+    one_liner: 上涨家数、波动率等描述性指标仪表盘
+    scores:
+      roi_executability: 7.8
+      compliance: 8.7
+      automation: 8.8
+      gtm_software: 6.8
+      unit_econ: 6.2
+      moat: 5.0
+      hours_fit: 8.2
+    rejected: false
+  - id: glossary_quiz
+    name: 互动术语与测验
+    one_liner: 股市机制术语图谱 + 自适应测验
+    scores:
+      roi_executability: 6.5
+      compliance: 9.2
+      automation: 7.5
+      gtm_software: 7.5
+      unit_econ: 5.5
+      moat: 4.5
+      hours_fit: 8.5
+    rejected: false
+  - id: paper_trading_curriculum
+    name: 模拟交易教育沙盒
+    one_liner: 虚拟资金练习 + 课程关卡，明确非真实交易建议
+    scores:
+      roi_executability: 6.8
+      compliance: 7.5
+      automation: 6.5
+      gtm_software: 6.0
+      unit_econ: 6.5
+      moat: 6.5
+      hours_fit: 5.5
+    rejected: false
+  - id: api_objective_metrics
+    name: 客观指标开发者 API
+    one_liner: 向开发者提供广度/波动等客观序列 API
+    scores:
+      roi_executability: 6.0
+      compliance: 8.5
+      automation: 8.0
+      gtm_software: 5.0
+      unit_econ: 7.2
+      moat: 6.0
+      hours_fit: 5.0
+    rejected: false
+  - id: REJECTED_trade_signals
+    name: 买卖信号/荐股服务（旧稿方向）
+    one_liner: 技术信号与个股推荐（违规风险高）
+    scores:
+      roi_executability: 5.0
+      compliance: 2.0
+      automation: 7.0
+      gtm_software: 6.0
+      unit_econ: 7.0
+      moat: 4.0
+      hours_fit: 5.0
+    rejected: true
+    reject_reason: 触碰投资建议/荐股红线；不符合合规与公序良俗边界
+
+# 选定产品（由评分模型写出；此处为产品经济参数，绑定 atlas）
+product:
+  id: atlas_literacy_dashboard
+  brand: MarketPulse AI
+  product_name: MarketPulse Atlas
+  positioning: 零人工运营的股市素养教育与客观市场仪表盘
+  plans:
+    basic_cny_month: 68      # ≈ $10
+    pro_cny_month: 168       # ≈ $25
+    basic_share: 0.65
+    pro_share: 0.35
+  gross_margin: 0.82         # AI+云可变成本后
+  trial_days: 7
+  trial_to_paid: 0.07        # 保守于旧稿 8%
+
+unit_economics:
+  # 月 churn；寿命 = 1/churn；基准取 B2C SaaS 中位附近偏保守
+  monthly_churn_base: 0.070
+  monthly_churn_bear: 0.095
+  monthly_churn_bull: 0.050
+  # 获客：SEO 为主 + 搜索广告；故意不用过低 CAC（旧稿 $15 已否定）
+  cac_cny_base: 300
+  cac_cny_bear: 450
+  cac_cny_bull: 180
+  # 支付与税/退款备抵（占收入）
+  payment_fee_rate: 0.035
+  refund_rate: 0.02
+
+# 5 年增长（付费用户年末库存；精益可执行、偏保守）
+growth:
+  base:
+    # 精益路径：第5年付费≈1000，对应年收入约 ¥120万量级
+    paying_end_y: [70, 180, 380, 650, 1000]
+    # 无人公司：opex 以广告/API/云/合规软件为主，无人力工资
+    opex_cny: [95000, 155000, 250000, 360000, 480000]
+    capital_inject_cny: [85000, 40000, 20000, 0, 0]
+  bear:
+    paying_end_y: [35, 80, 140, 190, 240]
+    opex_cny: [90000, 120000, 150000, 165000, 175000]
+    capital_inject_cny: [85000, 30000, 15000, 0, 0]
+  bull:
+    paying_end_y: [110, 300, 650, 1100, 1800]
+    opex_cny: [105000, 220000, 380000, 560000, 780000]
+    capital_inject_cny: [85000, 45000, 25000, 0, 0]
+
+costs:
+  # 每付费用户年可变交付成本（AI 生成、邮件、存储分摊）— 推测+单价推算
+  variable_cogs_per_paying_year_cny: 96
+  # 固定年基建（域名、监控、基础云、会计软件）
+  fixed_infra_year_cny: 18000
+  stripe_fee_rate: 0.029
+  stripe_fixed_cny: 2.0  # 约 $0.3
+
+risk_model:
+  n_sims: 20000
+  # 早期精益 SaaS 实现口径结局树（模型假设；披露于报告，非历史频率）
+  # 设计目标：胜率约 35–40%，赢时均值显著高于输时，使 Kelly 为正但不高
+  outcome_probs:
+    hard_fail: 0.30
+    zombie: 0.32
+    modest_success: 0.26
+    strong_success: 0.12
+  # 回收 = 倍数 × 累计投入（实现口径 MOIC）
+  recovery_mult:
+    hard_fail: [0.0, 0.10]
+    zombie: [0.10, 0.85]
+    modest_success: [1.15, 2.50]
+    strong_success: [2.50, 4.50]
+  risk_aversion_lambda: 0.75
+
+kelly:
+  total_capital_cny: 1000000
+  use_half_kelly: true
+
+compliance:
+  must_not:
+    - 个股买卖信号
+    - 个性化投资建议
+    - 承诺收益
+    - 未披露利益冲突的荐股
+  must_do:
+    - 每页非投顾免责声明
+    - 内容非个性化、定期、可追溯来源
+    - 客观指标方法论公开
+    - 重大上线前律师复核

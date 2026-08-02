@@ -1,0 +1,12 @@
+{
+  "us_fund_investors": 125000000,
+  "tam_cny": 4800000000.0,
+  "sam_cny": 576000000.0,
+  "som_y5_cny": 2304000.0,
+  "method": "TAM = ICI投资者数 × 付费意愿率 × 年ARPU；SAM = TAM × 素养+客观仪表盘细分占比；SOM = SAM × 5年可获份额（精益假设）",
+  "sources": "ICI 2025 Fact Book (>125M); rates in assumptions.yaml marked as model assumptions",
+  "tam_willingness_rate": 0.08,
+  "tam_arpu_cny_year": 480,
+  "sam_share_of_tam": 0.12,
+  "som_share_of_sam_y5": 0.004
+}

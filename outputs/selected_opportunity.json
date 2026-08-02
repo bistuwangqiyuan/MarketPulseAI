@@ -1,0 +1,61 @@
+{
+  "id": "atlas_literacy_dashboard",
+  "name": "MarketPulse Atlas",
+  "one_liner": "零人工股市素养微课 + 客观市场仪表盘（无荐股、无买卖信号）",
+  "weighted_score": 8.086,
+  "scores": {
+    "roi_executability": 8.2,
+    "compliance": 9.0,
+    "automation": 8.5,
+    "gtm_software": 8.0,
+    "unit_econ": 7.5,
+    "moat": 6.5,
+    "hours_fit": 8.0
+  },
+  "selection_rule": "Maximize weighted score among candidates with compliance>=6.0 and not force-rejected",
+  "product": {
+    "id": "atlas_literacy_dashboard",
+    "brand": "MarketPulse AI",
+    "product_name": "MarketPulse Atlas",
+    "positioning": "零人工运营的股市素养教育与客观市场仪表盘",
+    "plans": {
+      "basic_cny_month": 68,
+      "pro_cny_month": 168,
+      "basic_share": 0.65,
+      "pro_share": 0.35
+    },
+    "gross_margin": 0.82,
+    "trial_days": 7,
+    "trial_to_paid": 0.07
+  },
+  "compliance": {
+    "must_not": [
+      "个股买卖信号",
+      "个性化投资建议",
+      "承诺收益",
+      "未披露利益冲突的荐股"
+    ],
+    "must_do": [
+      "每页非投顾免责声明",
+      "内容非个性化、定期、可追溯来源",
+      "客观指标方法论公开",
+      "重大上线前律师复核"
+    ]
+  },
+  "keyword_snapshot": {
+    "query": "stock markets",
+    "search_volume": 20000,
+    "growth_pct": 400,
+    "region": "US",
+    "intent": "informational",
+    "intent_score": 7,
+    "category": "Business and Finance",
+    "source": "need.txt trending_now snapshot",
+    "note": "搜索量为采集快照，不可用公开 Trends 精确复原；不作为财务硬输入"
+  },
+  "constraints": {
+    "founder_hours_per_week": 20,
+    "funding_mode": "bootstrapped_self_funded",
+    "currency": "CNY"
+  }
+}

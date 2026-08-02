@@ -1,0 +1,44 @@
+{
+  "bear": {
+    "scenario": "bear",
+    "arpu_month_cny": 103.0,
+    "arpu_year_cny": 1236.0,
+    "monthly_churn": 0.095,
+    "lifetime_months": 10.5263,
+    "gross_margin": 0.82,
+    "cac_cny": 450,
+    "ltv_cny": 889.0526,
+    "ltv_cac": 1.9757,
+    "payback_months": 5.328,
+    "healthy_ltv_cac_min": 3.0,
+    "note": "LTV = ARPU × (1/churn) × gross_margin；实现前为模型期望值"
+  },
+  "base": {
+    "scenario": "base",
+    "arpu_month_cny": 103.0,
+    "arpu_year_cny": 1236.0,
+    "monthly_churn": 0.07,
+    "lifetime_months": 14.2857,
+    "gross_margin": 0.82,
+    "cac_cny": 300,
+    "ltv_cny": 1206.5714,
+    "ltv_cac": 4.0219,
+    "payback_months": 3.552,
+    "healthy_ltv_cac_min": 3.0,
+    "note": "LTV = ARPU × (1/churn) × gross_margin；实现前为模型期望值"
+  },
+  "bull": {
+    "scenario": "bull",
+    "arpu_month_cny": 103.0,
+    "arpu_year_cny": 1236.0,
+    "monthly_churn": 0.05,
+    "lifetime_months": 20.0,
+    "gross_margin": 0.82,
+    "cac_cny": 180,
+    "ltv_cny": 1689.2,
+    "ltv_cac": 9.3844,
+    "payback_months": 2.1312,
+    "healthy_ltv_cac_min": 3.0,
+    "note": "LTV = ARPU × (1/churn) × gross_margin；实现前为模型期望值"
+  }
+}

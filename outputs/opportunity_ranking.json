@@ -1,0 +1,338 @@
+{
+  "weights": {
+    "roi_executability": 0.18,
+    "compliance": 0.2,
+    "automation": 0.15,
+    "gtm_software": 0.12,
+    "unit_econ": 0.15,
+    "moat": 0.1,
+    "hours_fit": 0.1
+  },
+  "compliance_floor": 6.0,
+  "ranking": [
+    {
+      "id": "atlas_literacy_dashboard",
+      "name": "MarketPulse Atlas",
+      "one_liner": "零人工股市素养微课 + 客观市场仪表盘（无荐股、无买卖信号）",
+      "scores": {
+        "roi_executability": 8.2,
+        "compliance": 9.0,
+        "automation": 8.5,
+        "gtm_software": 8.0,
+        "unit_econ": 7.5,
+        "moat": 6.5,
+        "hours_fit": 8.0
+      },
+      "weighted_score": 8.086,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "breadth_radar",
+      "name": "市场广度/波动客观雷达",
+      "one_liner": "上涨家数、波动率等描述性指标仪表盘",
+      "scores": {
+        "roi_executability": 7.8,
+        "compliance": 8.7,
+        "automation": 8.8,
+        "gtm_software": 6.8,
+        "unit_econ": 6.2,
+        "moat": 5.0,
+        "hours_fit": 8.2
+      },
+      "weighted_score": 7.53,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "news_digest_facts",
+      "name": "结构化财经新闻/披露摘要",
+      "one_liner": "定时抓取公开新闻与 SEC 披露，生成带出处的事实摘要",
+      "scores": {
+        "roi_executability": 7.5,
+        "compliance": 8.5,
+        "automation": 9.0,
+        "gtm_software": 7.0,
+        "unit_econ": 6.5,
+        "moat": 5.5,
+        "hours_fit": 7.5
+      },
+      "weighted_score": 7.515,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "earnings_explainer",
+      "name": "财报日历 + 通俗解读",
+      "one_liner": "财报日程与文件要点的非建议式解释",
+      "scores": {
+        "roi_executability": 7.2,
+        "compliance": 8.0,
+        "automation": 8.0,
+        "gtm_software": 7.2,
+        "unit_econ": 6.8,
+        "moat": 6.0,
+        "hours_fit": 7.0
+      },
+      "weighted_score": 7.28,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "portfolio_ledger_backtest",
+      "name": "自助组合记账与回测沙盒",
+      "one_liner": "用户自有持仓记账 + 历史回测，不做推荐",
+      "scores": {
+        "roi_executability": 7.0,
+        "compliance": 8.8,
+        "automation": 7.0,
+        "gtm_software": 6.5,
+        "unit_econ": 7.0,
+        "moat": 7.0,
+        "hours_fit": 6.5
+      },
+      "weighted_score": 7.25,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "glossary_quiz",
+      "name": "互动术语与测验",
+      "one_liner": "股市机制术语图谱 + 自适应测验",
+      "scores": {
+        "roi_executability": 6.5,
+        "compliance": 9.2,
+        "automation": 7.5,
+        "gtm_software": 7.5,
+        "unit_econ": 5.5,
+        "moat": 4.5,
+        "hours_fit": 8.5
+      },
+      "weighted_score": 7.16,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "api_objective_metrics",
+      "name": "客观指标开发者 API",
+      "one_liner": "向开发者提供广度/波动等客观序列 API",
+      "scores": {
+        "roi_executability": 6.0,
+        "compliance": 8.5,
+        "automation": 8.0,
+        "gtm_software": 5.0,
+        "unit_econ": 7.2,
+        "moat": 6.0,
+        "hours_fit": 5.0
+      },
+      "weighted_score": 6.76,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "paper_trading_curriculum",
+      "name": "模拟交易教育沙盒",
+      "one_liner": "虚拟资金练习 + 课程关卡，明确非真实交易建议",
+      "scores": {
+        "roi_executability": 6.8,
+        "compliance": 7.5,
+        "automation": 6.5,
+        "gtm_software": 6.0,
+        "unit_econ": 6.5,
+        "moat": 6.5,
+        "hours_fit": 5.5
+      },
+      "weighted_score": 6.594,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "REJECTED_trade_signals",
+      "name": "买卖信号/荐股服务（旧稿方向）",
+      "one_liner": "技术信号与个股推荐（违规风险高）",
+      "scores": {
+        "roi_executability": 5.0,
+        "compliance": 2.0,
+        "automation": 7.0,
+        "gtm_software": 6.0,
+        "unit_econ": 7.0,
+        "moat": 4.0,
+        "hours_fit": 5.0
+      },
+      "weighted_score": 5.02,
+      "compliance_fail": true,
+      "reject_reason": "触碰投资建议/荐股红线；不符合合规与公序良俗边界",
+      "eligible": false
+    }
+  ],
+  "eligible_ranking": [
+    {
+      "id": "atlas_literacy_dashboard",
+      "name": "MarketPulse Atlas",
+      "one_liner": "零人工股市素养微课 + 客观市场仪表盘（无荐股、无买卖信号）",
+      "scores": {
+        "roi_executability": 8.2,
+        "compliance": 9.0,
+        "automation": 8.5,
+        "gtm_software": 8.0,
+        "unit_econ": 7.5,
+        "moat": 6.5,
+        "hours_fit": 8.0
+      },
+      "weighted_score": 8.086,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "breadth_radar",
+      "name": "市场广度/波动客观雷达",
+      "one_liner": "上涨家数、波动率等描述性指标仪表盘",
+      "scores": {
+        "roi_executability": 7.8,
+        "compliance": 8.7,
+        "automation": 8.8,
+        "gtm_software": 6.8,
+        "unit_econ": 6.2,
+        "moat": 5.0,
+        "hours_fit": 8.2
+      },
+      "weighted_score": 7.53,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "news_digest_facts",
+      "name": "结构化财经新闻/披露摘要",
+      "one_liner": "定时抓取公开新闻与 SEC 披露，生成带出处的事实摘要",
+      "scores": {
+        "roi_executability": 7.5,
+        "compliance": 8.5,
+        "automation": 9.0,
+        "gtm_software": 7.0,
+        "unit_econ": 6.5,
+        "moat": 5.5,
+        "hours_fit": 7.5
+      },
+      "weighted_score": 7.515,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "earnings_explainer",
+      "name": "财报日历 + 通俗解读",
+      "one_liner": "财报日程与文件要点的非建议式解释",
+      "scores": {
+        "roi_executability": 7.2,
+        "compliance": 8.0,
+        "automation": 8.0,
+        "gtm_software": 7.2,
+        "unit_econ": 6.8,
+        "moat": 6.0,
+        "hours_fit": 7.0
+      },
+      "weighted_score": 7.28,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "portfolio_ledger_backtest",
+      "name": "自助组合记账与回测沙盒",
+      "one_liner": "用户自有持仓记账 + 历史回测，不做推荐",
+      "scores": {
+        "roi_executability": 7.0,
+        "compliance": 8.8,
+        "automation": 7.0,
+        "gtm_software": 6.5,
+        "unit_econ": 7.0,
+        "moat": 7.0,
+        "hours_fit": 6.5
+      },
+      "weighted_score": 7.25,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "glossary_quiz",
+      "name": "互动术语与测验",
+      "one_liner": "股市机制术语图谱 + 自适应测验",
+      "scores": {
+        "roi_executability": 6.5,
+        "compliance": 9.2,
+        "automation": 7.5,
+        "gtm_software": 7.5,
+        "unit_econ": 5.5,
+        "moat": 4.5,
+        "hours_fit": 8.5
+      },
+      "weighted_score": 7.16,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "api_objective_metrics",
+      "name": "客观指标开发者 API",
+      "one_liner": "向开发者提供广度/波动等客观序列 API",
+      "scores": {
+        "roi_executability": 6.0,
+        "compliance": 8.5,
+        "automation": 8.0,
+        "gtm_software": 5.0,
+        "unit_econ": 7.2,
+        "moat": 6.0,
+        "hours_fit": 5.0
+      },
+      "weighted_score": 6.76,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    },
+    {
+      "id": "paper_trading_curriculum",
+      "name": "模拟交易教育沙盒",
+      "one_liner": "虚拟资金练习 + 课程关卡，明确非真实交易建议",
+      "scores": {
+        "roi_executability": 6.8,
+        "compliance": 7.5,
+        "automation": 6.5,
+        "gtm_software": 6.0,
+        "unit_econ": 6.5,
+        "moat": 6.5,
+        "hours_fit": 5.5
+      },
+      "weighted_score": 6.594,
+      "compliance_fail": false,
+      "reject_reason": null,
+      "eligible": true
+    }
+  ],
+  "selected": {
+    "id": "atlas_literacy_dashboard",
+    "name": "MarketPulse Atlas",
+    "one_liner": "零人工股市素养微课 + 客观市场仪表盘（无荐股、无买卖信号）",
+    "weighted_score": 8.086,
+    "scores": {
+      "roi_executability": 8.2,
+      "compliance": 9.0,
+      "automation": 8.5,
+      "gtm_software": 8.0,
+      "unit_econ": 7.5,
+      "moat": 6.5,
+      "hours_fit": 8.0
+    },
+    "selection_rule": "Maximize weighted score among candidates with compliance>=6.0 and not force-rejected"
+  }
+}
