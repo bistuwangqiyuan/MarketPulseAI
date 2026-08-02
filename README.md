@@ -1,15 +1,24 @@
-# MarketPulse AI — 商业机会挖掘与分析报告
+# MarketPulse AI — Atlas
 
-锚定谷歌热词 `stock markets`，在**不做荐股/买卖信号**的合规边界内，重选最优零人工在线服务（**MarketPulse Atlas**），并给出可复现财务与 Kelly 仓位结论。
+锚定谷歌热词 `stock markets` 的合规零人工产品：**MarketPulse Atlas**（素养微课 + 客观市场仪表盘）。
 
-## 约束
+## Web 产品（Vercel）
 
-- 1 人，每周 ≤20 小时开发
-- 全 AI 员工 / 无人日常运营
-- 纯自有资金精益创业（CNY）
-- 总风险资本 ¥1,000,000 计算 Kelly
+应用位于 [`web/`](web/)：
 
-## 一键复现
+```bash
+cd web
+npm install
+npm run dev
+npm run build
+npm run check:copy
+```
+
+部署：Vercel 项目 Root Directory 设为 `web`。
+
+**生产地址：** https://marketpulse-atlas.vercel.app
+
+## 商业计划复现（Python）
 
 ```bash
 python -m model.run_all
@@ -18,22 +27,16 @@ python report/export_pdf.py
 python -m unittest model.tests.test_formulas
 ```
 
-## 关键交付
-
 | 路径 | 说明 |
 |------|------|
-| `report/index.html` | 苹果视觉风格正式报告 |
-| `report/MarketPulse_AI_Business_Opportunity_Report.pdf` | HTML 导出 PDF |
-| `outputs/report_bundle.json` | 报告数字单一真相源 |
-| `data/assumptions.yaml` | 全部假设与候选评分 |
+| `web/` | Next.js 产品 |
+| `report/index.html` | BP HTML 报告 |
+| `outputs/report_bundle.json` | 财务数字真相源 |
+| `data/assumptions.yaml` | 假设与机会评分 |
 | `research/sources.md` | 出处与交叉验证 |
 
-## 口径
+## 产品红线
 
-- **实现口径**：只计 5 年内可提取现金；失败/无流动性 ≈ 0
-- **非投顾**：教育 + 客观数据工具；不构成投资建议
-- **主披露期望年化**：`(E[MOIC])^(1/5) - 1`
-- **风险调整年化**：期望年化 − λ × 下行偏差
-- **Kelly**：`f* = p - (1-p)/b`；建议半 Kelly
-
-原始输入见 `need.txt`（旧稿，结论以本仓库重算为准）。
+- 不构成投资建议
+- 不做个股推荐 / 买卖信号
+- 数据失败时降级，不编造行情

@@ -1,0 +1,56 @@
+{
+  "asOf": "2026-08-02T16:00:00.000Z",
+  "delayed": true,
+  "status": "fallback",
+  "message": "静态回退快照（仅在实时源失败时使用）",
+  "indices": [
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": null,
+      "changePercent": null,
+      "previousClose": null,
+      "currency": "USD",
+      "source": "static fallback"
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "Nasdaq Composite",
+      "price": null,
+      "changePercent": null,
+      "previousClose": null,
+      "currency": "USD",
+      "source": "static fallback"
+    },
+    {
+      "symbol": "^DJI",
+      "name": "Dow Jones",
+      "price": null,
+      "changePercent": null,
+      "previousClose": null,
+      "currency": "USD",
+      "source": "static fallback"
+    }
+  ],
+  "vix": {
+    "symbol": "^VIX",
+    "name": "CBOE VIX",
+    "price": null,
+    "changePercent": null,
+    "previousClose": null,
+    "currency": "USD",
+    "source": "static fallback"
+  },
+  "breadth": {
+    "label": "ETF 样本涨跌家数（描述性代理，非官方广度）",
+    "up": 0,
+    "down": 0,
+    "flat": 0,
+    "sampleSize": 0,
+    "symbolsUp": [],
+    "symbolsDown": [],
+    "note": "回退快照不含实时计数。",
+    "source": "static fallback"
+  },
+  "methodologyUrl": "/methodology"
+}
